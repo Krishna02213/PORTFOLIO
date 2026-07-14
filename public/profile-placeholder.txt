@@ -1,0 +1,11 @@
+# Profile Photo Placeholder
+
+Please add your professional profile photo to this directory and name it "profile.jpg" or "profile.png".
+
+The profile photo should be:
+- Professional headshot
+- Square or 4:3 aspect ratio
+- High resolution (at least 500x500px)
+- PNG or JPG format
+
+Once added, update the Hero component to use: /profile.jpg or /profile.png
